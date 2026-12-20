@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AURORA AIRWAYS — 14 Missions · 12 Islands · 4 Aircraft · Cockpit+Chase · Career, Logbook &amp; 24 Achievements</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #0a1626; height: 100%; overflow: hidden; }
+  body { display: flex; align-items: center; justify-content: center;
+         font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
+  #wrap { position: relative; width: min(100vw, 177.78vh); aspect-ratio: 16 / 9; }
+  canvas { display: block; width: 100%; height: 100%; background: #79b5d8;
+           box-shadow: 0 12px 60px rgba(0,0,0,.55); cursor: crosshair; }
+  #hint { position: absolute; left: 0; right: 0; bottom: -26px; text-align: center;
+          color: #8fb3cc; font-size: 13px; letter-spacing: .04em; }
+  @media (max-height: 560px) { #hint { display: none; } }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="hint">AURORA AIRWAYS · Arrows / WASD fly · Shift/Ctrl throttle · C camera · G gear · F flaps · Space action · P pause · H help</div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
